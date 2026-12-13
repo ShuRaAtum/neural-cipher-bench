@@ -1,0 +1,310 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "ARIA-128",
+    "implementation": "Natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "torch-cpu-fp16",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC5794-A.1",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12206,
+      "depth_relu": 47,
+      "macs_dense": 883200,
+      "macs_nonzero": 686592,
+      "corners": 75008
+    },
+    "throughput": {
+      "mean_time_ms": 2.147742,
+      "blocks_per_sec": 465.605,
+      "mbps": 0.06,
+      "mbps_std": 0.001
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.495403,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512",
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ARIA-128",
+    "implementation": "Natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "torch-cpu-fp16",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC5794-A.1",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12206,
+      "depth_relu": 47,
+      "macs_dense": 883200,
+      "macs_nonzero": 686592,
+      "corners": 75008
+    },
+    "throughput": {
+      "mean_time_ms": 44.456379,
+      "blocks_per_sec": 1439.613,
+      "mbps": 0.184,
+      "mbps_std": 0.053
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.495403,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512",
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ARIA-128",
+    "implementation": "Natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "torch-cpu-fp16",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC5794-A.1",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12206,
+      "depth_relu": 47,
+      "macs_dense": 883200,
+      "macs_nonzero": 686592,
+      "corners": 75008
+    },
+    "throughput": {
+      "mean_time_ms": 89.620926,
+      "blocks_per_sec": 1428.238,
+      "mbps": 0.183,
+      "mbps_std": 0.058
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.495403,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512",
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ARIA-128",
+    "implementation": "Natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "torch-cpu-fp16",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC5794-A.1",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12206,
+      "depth_relu": 47,
+      "macs_dense": 883200,
+      "macs_nonzero": 686592,
+      "corners": 75008
+    },
+    "throughput": {
+      "mean_time_ms": 329.070594,
+      "blocks_per_sec": 1555.897,
+      "mbps": 0.199,
+      "mbps_std": 0.049
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.495403,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512",
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ARIA-128",
+    "implementation": "Natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "torch-cpu-fp16",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC5794-A.1",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12206,
+      "depth_relu": 47,
+      "macs_dense": 883200,
+      "macs_nonzero": 686592,
+      "corners": 75008
+    },
+    "throughput": {
+      "mean_time_ms": 647.339004,
+      "blocks_per_sec": 1581.86,
+      "mbps": 0.202,
+      "mbps_std": 0.051
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.495403,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512",
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ARIA-128",
+    "implementation": "Natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "torch-cpu-fp16",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC5794-A.1",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12206,
+      "depth_relu": 47,
+      "macs_dense": 883200,
+      "macs_nonzero": 686592,
+      "corners": 75008
+    },
+    "throughput": {
+      "mean_time_ms": 1670.445422,
+      "blocks_per_sec": 1226.02,
+      "mbps": 0.157,
+      "mbps_std": 0.021
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.495403,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512",
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ARIA-128",
+    "implementation": "Natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "torch-cpu-fp16",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC5794-A.1",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12206,
+      "depth_relu": 47,
+      "macs_dense": 883200,
+      "macs_nonzero": 686592,
+      "corners": 75008
+    },
+    "throughput": {
+      "mean_time_ms": 3748.200183,
+      "blocks_per_sec": 1092.791,
+      "mbps": 0.14,
+      "mbps_std": 0.018
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.495403,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512",
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  }
+]

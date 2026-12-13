@@ -1,0 +1,266 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "ChaCha20",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-8439-2.3.2+2.4.2+A.1 (block vectors) @artifact (KAT n=6)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 41,
+      "depth_relu": 2672,
+      "macs_dense": 288928,
+      "macs_nonzero": 288928,
+      "corners": 103472
+    },
+    "throughput": {
+      "mean_time_ms": 6.076269,
+      "blocks_per_sec": 10532.779,
+      "mbps": 5.393,
+      "mbps_std": 0.012
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 281074.302958,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ChaCha20",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-8439-2.3.2+2.4.2+A.1 (block vectors) @artifact (KAT n=6)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 41,
+      "depth_relu": 2672,
+      "macs_dense": 288928,
+      "macs_nonzero": 288928,
+      "corners": 103472
+    },
+    "throughput": {
+      "mean_time_ms": 9.776478,
+      "blocks_per_sec": 13092.65,
+      "mbps": 6.703,
+      "mbps_std": 0.027
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 281494.471958,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ChaCha20",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-8439-2.3.2+2.4.2+A.1 (block vectors) @artifact (KAT n=6)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 41,
+      "depth_relu": 2672,
+      "macs_dense": 288928,
+      "macs_nonzero": 288928,
+      "corners": 103472
+    },
+    "throughput": {
+      "mean_time_ms": 34.241702,
+      "blocks_per_sec": 14952.528,
+      "mbps": 7.656,
+      "mbps_std": 0.035
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 291896.999125,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ChaCha20",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-8439-2.3.2+2.4.2+A.1 (block vectors) @artifact (KAT n=6)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 41,
+      "depth_relu": 2672,
+      "macs_dense": 288928,
+      "macs_nonzero": 288928,
+      "corners": 103472
+    },
+    "throughput": {
+      "mean_time_ms": 85.188768,
+      "blocks_per_sec": 12020.364,
+      "mbps": 6.154,
+      "mbps_std": 0.062
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 306653.48875,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ChaCha20",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-8439-2.3.2+2.4.2+A.1 (block vectors) @artifact (KAT n=6)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 41,
+      "depth_relu": 2672,
+      "macs_dense": 288928,
+      "macs_nonzero": 288928,
+      "corners": 103472
+    },
+    "throughput": {
+      "mean_time_ms": 169.800788,
+      "blocks_per_sec": 12061.193,
+      "mbps": 6.175,
+      "mbps_std": 0.008
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 332300.318792,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "ChaCha20",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-8439-2.3.2+2.4.2+A.1 (block vectors) @artifact (KAT n=6)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 41,
+      "depth_relu": 2672,
+      "macs_dense": 288928,
+      "macs_nonzero": 288928,
+      "corners": 103472
+    },
+    "throughput": {
+      "mean_time_ms": 374.42488,
+      "blocks_per_sec": 10939.444,
+      "mbps": 5.601,
+      "mbps_std": 0.016
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 342917.56,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  }
+]

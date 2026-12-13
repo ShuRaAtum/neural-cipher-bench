@@ -1,0 +1,310 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "GB/T 32907-2016 (RFC 8998 cipher) @artifact (KAT n=1)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 0.23716,
+      "blocks_per_sec": 4216.57,
+      "mbps": 0.54,
+      "mbps_std": 0.026
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 0.2819,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9+key-input",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "GB/T 32907-2016 (RFC 8998 cipher) @artifact (KAT n=1)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 1.237055,
+      "blocks_per_sec": 51735.776,
+      "mbps": 6.622,
+      "mbps_std": 0.135
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 0.2819,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9+key-input",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "GB/T 32907-2016 (RFC 8998 cipher) @artifact (KAT n=1)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 2.247538,
+      "blocks_per_sec": 56951.195,
+      "mbps": 7.29,
+      "mbps_std": 0.075
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 0.2819,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9+key-input",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "GB/T 32907-2016 (RFC 8998 cipher) @artifact (KAT n=1)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 8.38364,
+      "blocks_per_sec": 61071.325,
+      "mbps": 7.817,
+      "mbps_std": 0.039
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 0.2819,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9+key-input",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "GB/T 32907-2016 (RFC 8998 cipher) @artifact (KAT n=1)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 14.017581,
+      "blocks_per_sec": 73051.122,
+      "mbps": 9.351,
+      "mbps_std": 0.042
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 0.2819,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9+key-input",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "GB/T 32907-2016 (RFC 8998 cipher) @artifact (KAT n=1)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 36.805527,
+      "blocks_per_sec": 55643.817,
+      "mbps": 7.122,
+      "mbps_std": 0.01
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 0.2819,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9+key-input",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (Neural Engine)",
+    "backend": "ane",
+    "precision": "fp16",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "GB/T 32907-2016 (RFC 8998 cipher) @artifact (KAT n=1)",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 88.733802,
+      "blocks_per_sec": 46160.538,
+      "mbps": 5.909,
+      "mbps_std": 0.002
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": true,
+      "threads": 1
+    },
+    "key_setup_ms": 0.2819,
+    "tooling": {
+      "framework": "coremltools 9.0 + torch 2.12.1",
+      "compile": "ct.convert:mlprogram:FLOAT16:9+key-input",
+      "commit": "63dc19cc113b346891692e282b605ba5bdaa9283"
+    }
+  }
+]

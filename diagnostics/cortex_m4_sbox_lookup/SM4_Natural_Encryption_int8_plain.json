@@ -1,0 +1,46 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "cortex_m4",
+    "device": "STM32L4+ Cortex-M4 (DEV_ID 0x470) @ 48MHz MSI",
+    "backend": "int8-gather",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "SM4",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 4.075687,
+      "blocks_per_sec": 245.3574,
+      "mbps": 0.031406,
+      "mbps_std": 1.5e-05
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": null,
+    "tooling": {
+      "framework": "arm-none-eabi-gcc 15.2.1 int8-gather (bare-metal)",
+      "compile": "-O3 -funroll-loops -mcpu=cortex-m4 + G1 gather (one-hot read-out -> table[byte] identity; S-box layers, ruling b)",
+      "commit": "fbeabb499eedf49ca2591837ae2347c2d571234b"
+    }
+  }
+]

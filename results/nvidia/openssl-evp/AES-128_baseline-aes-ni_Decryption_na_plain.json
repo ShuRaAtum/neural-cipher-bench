@@ -1,0 +1,530 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.000605,
+      "blocks_per_sec": 1653233.085,
+      "mbps": 211.614,
+      "mbps_std": 21.833
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.000623,
+      "blocks_per_sec": 102785761.754,
+      "mbps": 13156.578,
+      "mbps_std": 549.024
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.000691,
+      "blocks_per_sec": 185124160.304,
+      "mbps": 23695.893,
+      "mbps_std": 869.848
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.001089,
+      "blocks_per_sec": 469957098.554,
+      "mbps": 60154.509,
+      "mbps_std": 4682.55
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.001568,
+      "blocks_per_sec": 652914704.99,
+      "mbps": 83573.082,
+      "mbps_std": 1383.923
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.003209,
+      "blocks_per_sec": 638278684.664,
+      "mbps": 81699.672,
+      "mbps_std": 12453.262
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.004583,
+      "blocks_per_sec": 893698458.418,
+      "mbps": 114393.403,
+      "mbps_std": 5135.018
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 8192,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.008458,
+      "blocks_per_sec": 968588170.18,
+      "mbps": 123979.286,
+      "mbps_std": 450.497
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 16384,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.016212,
+      "blocks_per_sec": 1010585474.735,
+      "mbps": 129354.941,
+      "mbps_std": 1279.23
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 32768,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.031781,
+      "blocks_per_sec": 1031056258.517,
+      "mbps": 131975.201,
+      "mbps_std": 1248.595
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 65536,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.063608,
+      "blocks_per_sec": 1030302732.088,
+      "mbps": 131878.75,
+      "mbps_std": 1594.491
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-aes-ni",
+    "platform": "nvidia",
+    "device": "13th Gen Intel(R) Core(TM) i7-13700KF",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "aes-ni-openssl",
+    "batch_size": 131072,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.130319,
+      "blocks_per_sec": 1005776876.669,
+      "mbps": 128739.44,
+      "mbps_std": 5535.518
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.001311,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "562bc16bb5a610939ea5c36e4079086dff5ae8d7"
+    }
+  }
+]

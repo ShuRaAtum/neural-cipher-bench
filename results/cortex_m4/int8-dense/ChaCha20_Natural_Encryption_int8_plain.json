@@ -1,0 +1,46 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "ChaCha20",
+    "implementation": "Natural",
+    "platform": "cortex_m4",
+    "device": "STM32L4+ Cortex-M4 (DEV_ID 0x470) @ 48MHz MSI",
+    "backend": "int8-dense",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "ChaCha20",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 41,
+      "depth_relu": 2672,
+      "macs_dense": 288928,
+      "macs_nonzero": 288928,
+      "corners": 103472
+    },
+    "throughput": {
+      "mean_time_ms": 20.878833,
+      "blocks_per_sec": 47.8954,
+      "mbps": 0.024522,
+      "mbps_std": 0.0
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": null,
+    "tooling": {
+      "framework": "arm-none-eabi-gcc 15.2.1 int8-dense (bare-metal)",
+      "compile": "-O3 -funroll-loops -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 + SMLAD read-out (in-network dense)",
+      "commit": "b43a192e1da99b5487826c3aa7f26aaa66b77bd0"
+    }
+  }
+]

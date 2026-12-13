@@ -1,0 +1,530 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 0.210144,
+      "blocks_per_sec": 4758.642,
+      "mbps": 0.609,
+      "mbps_std": 0.023
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 0.214102,
+      "blocks_per_sec": 298922.831,
+      "mbps": 38.262,
+      "mbps_std": 0.264
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 0.224149,
+      "blocks_per_sec": 571048.418,
+      "mbps": 73.094,
+      "mbps_std": 0.505
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 0.346708,
+      "blocks_per_sec": 1476749.039,
+      "mbps": 189.024,
+      "mbps_std": 1.113
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 0.534019,
+      "blocks_per_sec": 1917536.332,
+      "mbps": 245.445,
+      "mbps_std": 0.846
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 0.990364,
+      "blocks_per_sec": 2067925.527,
+      "mbps": 264.694,
+      "mbps_std": 0.806
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 3.991834,
+      "blocks_per_sec": 1026094.873,
+      "mbps": 131.34,
+      "mbps_std": 0.541
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 8192,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 10.076361,
+      "blocks_per_sec": 812991.914,
+      "mbps": 104.063,
+      "mbps_std": 0.13
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 16384,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 20.72579,
+      "blocks_per_sec": 790512.676,
+      "mbps": 101.186,
+      "mbps_std": 0.099
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 32768,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 41.539852,
+      "blocks_per_sec": 788832.858,
+      "mbps": 100.971,
+      "mbps_std": 0.053
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 65536,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 83.362413,
+      "blocks_per_sec": 786157.666,
+      "mbps": 100.628,
+      "mbps_std": 0.048
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "Natural",
+    "platform": "nvidia",
+    "device": "NVIDIA GeForce RTX 4080",
+    "backend": "cuda",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 131072,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS+golden-cross-check",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 39,
+      "macs_dense": 1582592,
+      "macs_nonzero": 1123840,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 167.566666,
+      "blocks_per_sec": 782208.08,
+      "mbps": 100.123,
+      "mbps_std": 0.089
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.271662,
+    "tooling": {
+      "framework": "torch 2.12.1+cu126",
+      "compile": "torch.compile:max-autotune+fused-readout+int8",
+      "commit": "9335a3564e54871b308b731aa7132e1eb64aa0d9"
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+ "device": "NVIDIA GeForce RTX 4080 (driver 535.309.01)",
+ "framework": "torch 2.12.1+cu126",
+ "protocol": {
+  "timing": "benchmarks.harness.time_model (CUDA events)",
+  "warmup": 50,
+  "repetitions": 100,
+  "transfer_included": false
+ },
+ "date": "2026-11-28",
+ "script": "diagnostics/measure_gpu_controls.py",
+ "chacha20_adders": {
+  "description": "Corner-ReLU ChaCha20 block function with different 32-bit adders, fp16, torch.compile reduce-overhead (the mode of the reported ChaCha20 record).",
+  "variants": {
+   "ripple_reported_network": {
+    "depth_relu": 2672,
+    "corners": 103472,
+    "peak_mbps": 207.25,
+    "peak_std": 0.047,
+    "peak_batch": 65536,
+    "peak_is_last_measured_batch": false,
+    "sweep": [
+     {
+      "batch": 16384,
+      "mean_time_ms": 67.439418,
+      "blocks_per_sec": 242943.969,
+      "mbps": 124.387,
+      "mbps_std": 0.129,
+      "wall_s": 23.1
+     },
+     {
+      "batch": 32768,
+      "mean_time_ms": 128.143599,
+      "blocks_per_sec": 255713.125,
+      "mbps": 130.925,
+      "mbps_std": 0.035,
+      "wall_s": 31.6
+     },
+     {
+      "batch": 65536,
+      "mean_time_ms": 161.903006,
+      "blocks_per_sec": 404785.566,
+      "mbps": 207.25,
+      "mbps_std": 0.047,
+      "wall_s": 37.1
+     },
+     {
+      "batch": 131072,
+      "mean_time_ms": 498.123172,
+      "blocks_per_sec": 263131.706,
+      "mbps": 134.723,
+      "mbps_std": 0.018,
+      "wall_s": 87.1
+     }
+    ]
+   }
+  }
+ }
+}

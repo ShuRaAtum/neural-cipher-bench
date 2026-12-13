@@ -1,0 +1,46 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-swref",
+    "platform": "cortex_m4",
+    "device": "STM32L4+ Cortex-M4 (DEV_ID 0x470) @ 48MHz MSI",
+    "backend": "mbedtls",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "mbedtls-3.6.6-baremetal",
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC 3713 (key 000102..0f)",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.04625,
+      "blocks_per_sec": 21621.622,
+      "mbps": 2.7676,
+      "mbps_std": 0.0201
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": null,
+    "tooling": {
+      "framework": "mbedTLS v3.6.6 library/camellia.c",
+      "compile": "-O3 -funroll-loops -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard --specs=nano.specs --specs=rdimon.specs (bare-metal)",
+      "commit": "b43a192e1da99b5487826c3aa7f26aaa66b77bd0"
+    }
+  }
+]

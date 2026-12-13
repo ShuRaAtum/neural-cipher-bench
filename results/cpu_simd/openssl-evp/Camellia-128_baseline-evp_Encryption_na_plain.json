@@ -1,0 +1,530 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.001289,
+      "blocks_per_sec": 775684.901,
+      "mbps": 99.288,
+      "mbps_std": 3.162
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.005627,
+      "blocks_per_sec": 11373762.479,
+      "mbps": 1455.842,
+      "mbps_std": 11.083
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.010147,
+      "blocks_per_sec": 12615003.88,
+      "mbps": 1614.72,
+      "mbps_std": 70.346
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.037043,
+      "blocks_per_sec": 13821913.136,
+      "mbps": 1769.205,
+      "mbps_std": 79.045
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.070051,
+      "blocks_per_sec": 14617882.071,
+      "mbps": 1871.089,
+      "mbps_std": 127.454
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.126927,
+      "blocks_per_sec": 16135208.947,
+      "mbps": 2065.307,
+      "mbps_std": 91.51
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.249662,
+      "blocks_per_sec": 16406168.382,
+      "mbps": 2099.99,
+      "mbps_std": 44.584
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 8192,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.524731,
+      "blocks_per_sec": 15611823.432,
+      "mbps": 1998.313,
+      "mbps_std": 122.515
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 16384,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 1.004399,
+      "blocks_per_sec": 16312238.88,
+      "mbps": 2087.967,
+      "mbps_std": 63.071
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 32768,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 2.025291,
+      "blocks_per_sec": 16179405.754,
+      "mbps": 2070.964,
+      "mbps_std": 80.938
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 65536,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 4.087303,
+      "blocks_per_sec": 16034046.655,
+      "mbps": 2052.358,
+      "mbps_std": 85.307
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 131072,
+    "correctness": {
+      "kat_passed": null,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 8.153842,
+      "blocks_per_sec": 16074877.016,
+      "mbps": 2057.584,
+      "mbps_std": 62.16
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.091878,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "01ea46c25e2c39f40bb91d12f48d847cdfcf6737"
+    }
+  }
+]

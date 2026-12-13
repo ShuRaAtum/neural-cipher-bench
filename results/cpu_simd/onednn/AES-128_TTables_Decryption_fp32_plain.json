@@ -1,0 +1,530 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 0.597954,
+      "blocks_per_sec": 1672.368,
+      "mbps": 0.214,
+      "mbps_std": 0.007
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 1.948241,
+      "blocks_per_sec": 32850.143,
+      "mbps": 4.205,
+      "mbps_std": 0.031
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 3.097394,
+      "blocks_per_sec": 41325.059,
+      "mbps": 5.29,
+      "mbps_std": 0.111
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 13.941363,
+      "blocks_per_sec": 36725.247,
+      "mbps": 4.701,
+      "mbps_std": 0.334
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 46.39956,
+      "blocks_per_sec": 22069.175,
+      "mbps": 2.825,
+      "mbps_std": 0.036
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 137.970439,
+      "blocks_per_sec": 14843.759,
+      "mbps": 1.9,
+      "mbps_std": 0.051
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 317.537821,
+      "blocks_per_sec": 12899.251,
+      "mbps": 1.651,
+      "mbps_std": 0.212
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 8192,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 703.17789,
+      "blocks_per_sec": 11649.968,
+      "mbps": 1.491,
+      "mbps_std": 0.164
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 16384,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 1477.228732,
+      "blocks_per_sec": 11091.038,
+      "mbps": 1.42,
+      "mbps_std": 0.146
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 32768,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 2993.015584,
+      "blocks_per_sec": 10948.155,
+      "mbps": 1.401,
+      "mbps_std": 0.11
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 65536,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 6233.567274,
+      "blocks_per_sec": 10513.402,
+      "mbps": 1.346,
+      "mbps_std": 0.083
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz [avx512f,avx512bw,avx512vl,avx512dq,avx512_vnni,avx512vbmi,avx512_vbmi2,vaes,vpclmulqdq]",
+    "backend": "onednn",
+    "precision": "fp32",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": null,
+    "batch_size": 131072,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197+AESAVS",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 13998,
+      "depth_relu": 39,
+      "macs_dense": 2172416,
+      "macs_nonzero": 1418752,
+      "corners": 89856
+    },
+    "throughput": {
+      "mean_time_ms": 12095.065654,
+      "blocks_per_sec": 10836.816,
+      "mbps": 1.387,
+      "mbps_std": 0.058
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 0.178396,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu",
+      "compile": "mkldnn-avx512+fused-readout+torch.compile:cpu:reduce-overhead",
+      "commit": "69f6a8023d6dfd801b307061ae2e9ab37b0bbf99"
+    }
+  }
+]

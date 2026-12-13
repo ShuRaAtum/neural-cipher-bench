@@ -1,0 +1,46 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "ChaCha20",
+    "implementation": "baseline-swref",
+    "platform": "cortex_m4",
+    "device": "STM32L4+ Cortex-M4 (DEV_ID 0x470) @ 48MHz MSI",
+    "backend": "mbedtls",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "mbedtls-3.6.6-baremetal",
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC 8439 \u00a72.3.2",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.221042,
+      "blocks_per_sec": 4524.034,
+      "mbps": 2.3163,
+      "mbps_std": 0.0015
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": null,
+    "tooling": {
+      "framework": "mbedTLS v3.6.6 library/chacha20.c",
+      "compile": "-O3 -funroll-loops -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard --specs=nano.specs --specs=rdimon.specs (bare-metal)",
+      "commit": "f90d60345d8b41c73d23d42f091783a08a7a8877"
+    }
+  }
+]

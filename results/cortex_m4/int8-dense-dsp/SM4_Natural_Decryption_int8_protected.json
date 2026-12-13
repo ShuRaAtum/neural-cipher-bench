@@ -1,0 +1,46 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "SM4",
+    "implementation": "Natural",
+    "platform": "cortex_m4",
+    "device": "STM32L4+ Cortex-M4 (DEV_ID 0x470) @ 48MHz MSI",
+    "backend": "int8-dense-dsp",
+    "precision": "int8",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "SM4",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 5422,
+      "depth_relu": 160,
+      "macs_dense": 598016,
+      "macs_nonzero": 466944,
+      "corners": 53248
+    },
+    "throughput": {
+      "mean_time_ms": 31.504375,
+      "blocks_per_sec": 31.7416,
+      "mbps": 0.004063,
+      "mbps_std": 0.0
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": null,
+    "tooling": {
+      "framework": "arm-none-eabi-gcc 15.2.1 int8-dense-dsp (bare-metal)",
+      "compile": "-O3 -funroll-loops -mcpu=cortex-m4 + SMLAD read-out + XOR-corner DSP SIMD + one-hot expand DSP SIMD (in-network, no gather; constant-time)",
+      "commit": "82eddd97ccf3593f4d609413183a215cb5ef0894"
+    }
+  }
+]

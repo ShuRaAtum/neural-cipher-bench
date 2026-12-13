@@ -1,0 +1,530 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.000468,
+      "blocks_per_sec": 2135482.238,
+      "mbps": 273.342,
+      "mbps_std": 49.068
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.003424,
+      "blocks_per_sec": 18690658.472,
+      "mbps": 2392.404,
+      "mbps_std": 26.729
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.006503,
+      "blocks_per_sec": 19683245.909,
+      "mbps": 2519.455,
+      "mbps_std": 34.24
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.024806,
+      "blocks_per_sec": 20639958.232,
+      "mbps": 2641.915,
+      "mbps_std": 28.995
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.049703,
+      "blocks_per_sec": 20602571.102,
+      "mbps": 2637.129,
+      "mbps_std": 61.17
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.10155,
+      "blocks_per_sec": 20167393.609,
+      "mbps": 2581.426,
+      "mbps_std": 129.234
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.198618,
+      "blocks_per_sec": 20622552.601,
+      "mbps": 2639.687,
+      "mbps_std": 68.393
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 8192,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.396505,
+      "blocks_per_sec": 20660541.78,
+      "mbps": 2644.549,
+      "mbps_std": 62.241
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 16384,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 0.789327,
+      "blocks_per_sec": 20756918.839,
+      "mbps": 2656.886,
+      "mbps_std": 54.149
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 32768,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 1.574456,
+      "blocks_per_sec": 20812269.792,
+      "mbps": 2663.971,
+      "mbps_std": 37.377
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 65536,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 3.154259,
+      "blocks_per_sec": 20776989.135,
+      "mbps": 2659.455,
+      "mbps_std": 29.827
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "baseline-evp",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro (CPU, OpenSSL EVP)",
+    "backend": "openssl-evp",
+    "precision": "na",
+    "direction": "Encryption",
+    "protected": false,
+    "baseline": "openssl-evp",
+    "batch_size": 131072,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "RFC-3713+NTT-CRYPTREC (EVP wrapper, n=21)",
+      "equiv_samples": null
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 6.307295,
+      "blocks_per_sec": 20781014.788,
+      "mbps": 2659.97,
+      "mbps_std": 20.549
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.000534,
+    "tooling": {
+      "framework": "OpenSSL 3.6.3 9 Jun 2026",
+      "compile": null,
+      "commit": "c548e9470c86d596c5e7a8390787e094321ab0cc"
+    }
+  }
+]

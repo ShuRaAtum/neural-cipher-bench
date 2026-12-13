@@ -1,0 +1,530 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 0.244195,
+      "blocks_per_sec": 4095.089,
+      "mbps": 0.524,
+      "mbps_std": 0.016
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 0.273971,
+      "blocks_per_sec": 233601.149,
+      "mbps": 29.901,
+      "mbps_std": 1.05
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 0.31458,
+      "blocks_per_sec": 406892.244,
+      "mbps": 52.082,
+      "mbps_std": 1.869
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 0.71274,
+      "blocks_per_sec": 718354.16,
+      "mbps": 91.949,
+      "mbps_std": 6.146
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 1.146299,
+      "blocks_per_sec": 893309.588,
+      "mbps": 114.344,
+      "mbps_std": 3.695
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 2.0003,
+      "blocks_per_sec": 1023846.385,
+      "mbps": 131.052,
+      "mbps_std": 2.002
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 3.680863,
+      "blocks_per_sec": 1112782.522,
+      "mbps": 142.436,
+      "mbps_std": 0.549
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 8192,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 7.087038,
+      "blocks_per_sec": 1155913.039,
+      "mbps": 147.957,
+      "mbps_std": 0.327
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 16384,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 13.859453,
+      "blocks_per_sec": 1182153.478,
+      "mbps": 151.316,
+      "mbps_std": 0.203
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 32768,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 27.46322,
+      "blocks_per_sec": 1193159.435,
+      "mbps": 152.724,
+      "mbps_std": 0.17
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 65536,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 55.058554,
+      "blocks_per_sec": 1190296.421,
+      "mbps": 152.358,
+      "mbps_std": 0.068
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "Camellia-128",
+    "implementation": "Natural",
+    "platform": "apple_m4",
+    "device": "Apple M4 Pro",
+    "backend": "mps",
+    "precision": "fp16",
+    "direction": "Decryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 131072,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "RFC-3713+NTT-CRYPTREC",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 12234,
+      "depth_relu": 100,
+      "macs_dense": 648192,
+      "macs_nonzero": 500736,
+      "corners": 55680
+    },
+    "throughput": {
+      "mean_time_ms": 110.45596,
+      "blocks_per_sec": 1186644.89,
+      "mbps": 151.891,
+      "mbps_std": 0.058
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": 0.229475,
+    "tooling": {
+      "framework": "torch 2.12.1",
+      "compile": "metal-vfused-round",
+      "commit": "18e57e2d0048c441dba8a9621c4502a2cb679f95"
+    }
+  }
+]

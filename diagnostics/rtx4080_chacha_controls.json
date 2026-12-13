@@ -1,0 +1,441 @@
+{
+ "device": "NVIDIA GeForce RTX 4080 (driver 535.309.01)",
+ "framework": "torch 2.12.1+cu126",
+ "protocol": {
+  "timing": "benchmarks.harness.time_model (CUDA events)",
+  "warmup": 50,
+  "repetitions": 100,
+  "transfer_included": false
+ },
+ "date": "2026-11-28",
+ "script": "diagnostics/measure_gpu_controls.py",
+ "chacha20_adders": {
+  "description": "Corner-ReLU ChaCha20 block function with different 32-bit adders, fp16, torch.compile reduce-overhead (the mode of the reported ChaCha20 record).",
+  "variants": {
+   "sklansky": {
+    "depth_relu": 647,
+    "corners": 113552,
+    "peak_mbps": 1419.915,
+    "peak_std": 1.145,
+    "peak_batch": 16384,
+    "peak_is_last_measured_batch": false,
+    "sweep": [
+     {
+      "batch": 1,
+      "mean_time_ms": 0.502923,
+      "blocks_per_sec": 1988.375,
+      "mbps": 1.018,
+      "mbps_std": 0.004,
+      "wall_s": 40.3
+     },
+     {
+      "batch": 64,
+      "mean_time_ms": 0.605074,
+      "blocks_per_sec": 105772.144,
+      "mbps": 54.155,
+      "mbps_std": 0.263,
+      "wall_s": 43.8
+     },
+     {
+      "batch": 128,
+      "mean_time_ms": 0.637477,
+      "blocks_per_sec": 200791.416,
+      "mbps": 102.805,
+      "mbps_std": 0.344,
+      "wall_s": 43.0
+     },
+     {
+      "batch": 512,
+      "mean_time_ms": 0.785309,
+      "blocks_per_sec": 651972.294,
+      "mbps": 333.81,
+      "mbps_std": 0.879,
+      "wall_s": 44.1
+     },
+     {
+      "batch": 1024,
+      "mean_time_ms": 0.928969,
+      "blocks_per_sec": 1102296.953,
+      "mbps": 564.376,
+      "mbps_std": 3.124,
+      "wall_s": 44.8
+     },
+     {
+      "batch": 2048,
+      "mean_time_ms": 1.277215,
+      "blocks_per_sec": 1603489.197,
+      "mbps": 820.986,
+      "mbps_std": 2.216,
+      "wall_s": 44.6
+     },
+     {
+      "batch": 4096,
+      "mean_time_ms": 1.858101,
+      "blocks_per_sec": 2204401.042,
+      "mbps": 1128.653,
+      "mbps_std": 2.112,
+      "wall_s": 44.8
+     },
+     {
+      "batch": 8192,
+      "mean_time_ms": 3.227758,
+      "blocks_per_sec": 2537984.248,
+      "mbps": 1299.448,
+      "mbps_std": 1.179,
+      "wall_s": 45.2
+     },
+     {
+      "batch": 16384,
+      "mean_time_ms": 5.907824,
+      "blocks_per_sec": 2773271.646,
+      "mbps": 1419.915,
+      "mbps_std": 1.145,
+      "wall_s": 45.4
+     },
+     {
+      "batch": 32768,
+      "mean_time_ms": 12.955421,
+      "blocks_per_sec": 2529288.623,
+      "mbps": 1294.996,
+      "mbps_std": 2.698,
+      "wall_s": 46.2
+     },
+     {
+      "batch": 65536,
+      "mean_time_ms": 38.26364,
+      "blocks_per_sec": 1712748.697,
+      "mbps": 876.927,
+      "mbps_std": 0.538,
+      "wall_s": 53.4
+     },
+     {
+      "batch": 131072,
+      "mean_time_ms": 109.44817,
+      "blocks_per_sec": 1197571.42,
+      "mbps": 613.157,
+      "mbps_std": 0.212,
+      "wall_s": 63.5
+     }
+    ]
+   },
+   "brent_kung": {
+    "depth_relu": 890,
+    "corners": 98096,
+    "peak_mbps": 1187.813,
+    "peak_std": 4.727,
+    "peak_batch": 16384,
+    "peak_is_last_measured_batch": false,
+    "sweep": [
+     {
+      "batch": 1,
+      "mean_time_ms": 0.678659,
+      "blocks_per_sec": 1473.494,
+      "mbps": 0.754,
+      "mbps_std": 0.002,
+      "wall_s": 45.2
+     },
+     {
+      "batch": 64,
+      "mean_time_ms": 0.820594,
+      "blocks_per_sec": 77992.261,
+      "mbps": 39.932,
+      "mbps_std": 0.102,
+      "wall_s": 48.7
+     },
+     {
+      "batch": 128,
+      "mean_time_ms": 0.85549,
+      "blocks_per_sec": 149621.923,
+      "mbps": 76.606,
+      "mbps_std": 0.156,
+      "wall_s": 47.9
+     },
+     {
+      "batch": 512,
+      "mean_time_ms": 1.024444,
+      "blocks_per_sec": 499783.519,
+      "mbps": 255.889,
+      "mbps_std": 0.634,
+      "wall_s": 48.7
+     },
+     {
+      "batch": 1024,
+      "mean_time_ms": 1.168572,
+      "blocks_per_sec": 876283.068,
+      "mbps": 448.657,
+      "mbps_std": 3.986,
+      "wall_s": 48.1
+     },
+     {
+      "batch": 2048,
+      "mean_time_ms": 1.585714,
+      "blocks_per_sec": 1291531.554,
+      "mbps": 661.264,
+      "mbps_std": 1.075,
+      "wall_s": 46.6
+     },
+     {
+      "batch": 4096,
+      "mean_time_ms": 2.28806,
+      "blocks_per_sec": 1790162.707,
+      "mbps": 916.563,
+      "mbps_std": 1.134,
+      "wall_s": 49.2
+     },
+     {
+      "batch": 8192,
+      "mean_time_ms": 3.87301,
+      "blocks_per_sec": 2115150.814,
+      "mbps": 1082.957,
+      "mbps_std": 1.517,
+      "wall_s": 47.2
+     },
+     {
+      "batch": 16384,
+      "mean_time_ms": 7.062227,
+      "blocks_per_sec": 2319947.929,
+      "mbps": 1187.813,
+      "mbps_std": 4.727,
+      "wall_s": 50.6
+     },
+     {
+      "batch": 32768,
+      "mean_time_ms": 16.105302,
+      "blocks_per_sec": 2034609.449,
+      "mbps": 1041.72,
+      "mbps_std": 1.614,
+      "wall_s": 50.6
+     },
+     {
+      "batch": 65536,
+      "mean_time_ms": 45.078289,
+      "blocks_per_sec": 1453826.255,
+      "mbps": 744.359,
+      "mbps_std": 0.562,
+      "wall_s": 55.4
+     },
+     {
+      "batch": 131072,
+      "mean_time_ms": 144.881387,
+      "blocks_per_sec": 904684.879,
+      "mbps": 463.199,
+      "mbps_std": 0.182,
+      "wall_s": 71.1
+     }
+    ]
+   },
+   "ripple_same_style": {
+    "depth_relu": 2672,
+    "corners": 83312,
+    "peak_mbps": 347.016,
+    "peak_std": 1.346,
+    "peak_batch": 16384,
+    "peak_is_last_measured_batch": false,
+    "sweep": [
+     {
+      "batch": 1,
+      "mean_time_ms": 2.044998,
+      "blocks_per_sec": 488.998,
+      "mbps": 0.25,
+      "mbps_std": 0.001,
+      "wall_s": 143.7
+     },
+     {
+      "batch": 64,
+      "mean_time_ms": 2.451456,
+      "blocks_per_sec": 26106.934,
+      "mbps": 13.367,
+      "mbps_std": 0.018,
+      "wall_s": 150.9
+     },
+     {
+      "batch": 128,
+      "mean_time_ms": 2.588585,
+      "blocks_per_sec": 49447.872,
+      "mbps": 25.317,
+      "mbps_std": 0.043,
+      "wall_s": 150.9
+     },
+     {
+      "batch": 512,
+      "mean_time_ms": 3.10209,
+      "blocks_per_sec": 165050.036,
+      "mbps": 84.506,
+      "mbps_std": 0.157,
+      "wall_s": 150.2
+     },
+     {
+      "batch": 1024,
+      "mean_time_ms": 3.978486,
+      "blocks_per_sec": 257384.357,
+      "mbps": 131.781,
+      "mbps_std": 0.398,
+      "wall_s": 152.1
+     },
+     {
+      "batch": 2048,
+      "mean_time_ms": 5.324,
+      "blocks_per_sec": 384673.155,
+      "mbps": 196.953,
+      "mbps_std": 0.156,
+      "wall_s": 150.4
+     },
+     {
+      "batch": 4096,
+      "mean_time_ms": 7.977655,
+      "blocks_per_sec": 513434.06,
+      "mbps": 262.878,
+      "mbps_std": 0.205,
+      "wall_s": 151.3
+     },
+     {
+      "batch": 8192,
+      "mean_time_ms": 13.208042,
+      "blocks_per_sec": 620228.212,
+      "mbps": 317.557,
+      "mbps_std": 0.195,
+      "wall_s": 150.1
+     },
+     {
+      "batch": 16384,
+      "mean_time_ms": 24.173554,
+      "blocks_per_sec": 677765.473,
+      "mbps": 347.016,
+      "mbps_std": 1.346,
+      "wall_s": 156.8
+     },
+     {
+      "batch": 32768,
+      "mean_time_ms": 51.198272,
+      "blocks_per_sec": 640021.597,
+      "mbps": 327.691,
+      "mbps_std": 0.603,
+      "wall_s": 159.2
+     },
+     {
+      "batch": 65536,
+      "mean_time_ms": 219.699646,
+      "blocks_per_sec": 298298.16,
+      "mbps": 152.729,
+      "mbps_std": 0.042,
+      "wall_s": 186.2
+     },
+     {
+      "batch": 131072,
+      "mean_time_ms": 577.905612,
+      "blocks_per_sec": 226805.204,
+      "mbps": 116.124,
+      "mbps_std": 0.019,
+      "wall_s": 236.1
+     }
+    ]
+   },
+   "ripple_reported_network": {
+    "depth_relu": 2672,
+    "corners": 103472,
+    "peak_mbps": 205.142,
+    "peak_std": 0.052,
+    "peak_batch": 65536,
+    "peak_is_last_measured_batch": false,
+    "sweep": [
+     {
+      "batch": 1,
+      "mean_time_ms": 12.83062,
+      "blocks_per_sec": 77.939,
+      "mbps": 0.04,
+      "mbps_std": 0.0,
+      "wall_s": 178.7
+     },
+     {
+      "batch": 64,
+      "mean_time_ms": 13.868175,
+      "blocks_per_sec": 4614.883,
+      "mbps": 2.363,
+      "mbps_std": 0.0,
+      "wall_s": 194.3
+     },
+     {
+      "batch": 128,
+      "mean_time_ms": 13.836232,
+      "blocks_per_sec": 9251.074,
+      "mbps": 4.737,
+      "mbps_std": 0.001,
+      "wall_s": 186.3
+     },
+     {
+      "batch": 512,
+      "mean_time_ms": 14.199081,
+      "blocks_per_sec": 36058.673,
+      "mbps": 18.462,
+      "mbps_std": 0.016,
+      "wall_s": 200.0
+     },
+     {
+      "batch": 1024,
+      "mean_time_ms": 12.645581,
+      "blocks_per_sec": 80976.905,
+      "mbps": 41.46,
+      "mbps_std": 0.047,
+      "wall_s": 190.5
+     },
+     {
+      "batch": 2048,
+      "mean_time_ms": 15.535739,
+      "blocks_per_sec": 131825.074,
+      "mbps": 67.494,
+      "mbps_std": 0.011,
+      "wall_s": 202.2
+     },
+     {
+      "batch": 4096,
+      "mean_time_ms": 25.268537,
+      "blocks_per_sec": 162098.82,
+      "mbps": 82.995,
+      "mbps_std": 0.061,
+      "wall_s": 193.7
+     },
+     {
+      "batch": 8192,
+      "mean_time_ms": 39.470684,
+      "blocks_per_sec": 207546.441,
+      "mbps": 106.264,
+      "mbps_std": 0.009,
+      "wall_s": 203.9
+     },
+     {
+      "batch": 16384,
+      "mean_time_ms": 67.667379,
+      "blocks_per_sec": 242125.529,
+      "mbps": 123.968,
+      "mbps_std": 0.206,
+      "wall_s": 204.1
+     },
+     {
+      "batch": 32768,
+      "mean_time_ms": 128.289447,
+      "blocks_per_sec": 255422.412,
+      "mbps": 130.776,
+      "mbps_std": 0.097,
+      "wall_s": 223.0
+     },
+     {
+      "batch": 65536,
+      "mean_time_ms": 163.566996,
+      "blocks_per_sec": 400667.625,
+      "mbps": 205.142,
+      "mbps_std": 0.052,
+      "wall_s": 455.5
+     },
+     {
+      "batch": 131072,
+      "mean_time_ms": 497.196547,
+      "blocks_per_sec": 263622.104,
+      "mbps": 134.975,
+      "mbps_std": 0.109,
+      "wall_s": 498.9
+     }
+    ]
+   }
+  }
+ }
+}

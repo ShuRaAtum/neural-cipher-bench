@@ -1,0 +1,46 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "TTables",
+    "platform": "cortex_m4",
+    "device": "STM32L4+ Cortex-M4 (DEV_ID 0x470) @ 48MHz MSI",
+    "backend": "int8-dense-dsp",
+    "precision": "int8",
+    "direction": "Encryption",
+    "protected": true,
+    "baseline": null,
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": true,
+      "vectors": "FIPS-197",
+      "equiv_samples": 10000
+    },
+    "network": {
+      "params": 9902,
+      "depth_relu": 30,
+      "macs_dense": 1287680,
+      "macs_nonzero": 828928,
+      "corners": 52992
+    },
+    "throughput": {
+      "mean_time_ms": 87.532104,
+      "blocks_per_sec": 11.4244,
+      "mbps": 0.001462,
+      "mbps_std": 0.0
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 1
+    },
+    "key_setup_ms": null,
+    "tooling": {
+      "framework": "arm-none-eabi-gcc 15.2.1 int8-dense-dsp (bare-metal)",
+      "compile": "-O3 -funroll-loops -mcpu=cortex-m4 + SMLAD read-out + one-hot expand DSP SIMD (in-network, no gather; constant-time; XOR-corner SIMD omitted = AES net-loss)",
+      "commit": "82eddd97ccf3593f4d609413183a215cb5ef0894"
+    }
+  }
+]

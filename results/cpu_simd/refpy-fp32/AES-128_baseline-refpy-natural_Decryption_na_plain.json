@@ -1,0 +1,310 @@
+[
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-refpy-natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "refpy-fp32",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "refpy-neuralaesbase",
+    "batch_size": 1,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "FIPS-197+AESAVS; original-refpy KAT checks=6",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 1.848646,
+      "blocks_per_sec": 540.937,
+      "mbps": 0.069,
+      "mbps_std": 0.009
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 3.124521,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu; original nn_aes.py; dtype=fp32",
+      "compile": null,
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-refpy-natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "refpy-fp32",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "refpy-neuralaesbase",
+    "batch_size": 64,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "FIPS-197+AESAVS; original-refpy KAT checks=6",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 4.303742,
+      "blocks_per_sec": 14870.781,
+      "mbps": 1.903,
+      "mbps_std": 0.072
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 3.124521,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu; original nn_aes.py; dtype=fp32",
+      "compile": null,
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-refpy-natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "refpy-fp32",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "refpy-neuralaesbase",
+    "batch_size": 128,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "FIPS-197+AESAVS; original-refpy KAT checks=6",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 6.22018,
+      "blocks_per_sec": 20578.182,
+      "mbps": 2.634,
+      "mbps_std": 0.071
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 3.124521,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu; original nn_aes.py; dtype=fp32",
+      "compile": null,
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-refpy-natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "refpy-fp32",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "refpy-neuralaesbase",
+    "batch_size": 512,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "FIPS-197+AESAVS; original-refpy KAT checks=6",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 34.278263,
+      "blocks_per_sec": 14936.58,
+      "mbps": 1.912,
+      "mbps_std": 0.318
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 3.124521,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu; original nn_aes.py; dtype=fp32",
+      "compile": null,
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-refpy-natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "refpy-fp32",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "refpy-neuralaesbase",
+    "batch_size": 1024,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "FIPS-197+AESAVS; original-refpy KAT checks=6",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 174.140023,
+      "blocks_per_sec": 5880.325,
+      "mbps": 0.753,
+      "mbps_std": 0.163
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 3.124521,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu; original nn_aes.py; dtype=fp32",
+      "compile": null,
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-refpy-natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "refpy-fp32",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "refpy-neuralaesbase",
+    "batch_size": 2048,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "FIPS-197+AESAVS; original-refpy KAT checks=6",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 350.53124,
+      "blocks_per_sec": 5842.561,
+      "mbps": 0.748,
+      "mbps_std": 0.177
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 3.124521,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu; original nn_aes.py; dtype=fp32",
+      "compile": null,
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "cipher": "AES-128",
+    "implementation": "baseline-refpy-natural",
+    "platform": "cpu_simd",
+    "device": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+    "backend": "refpy-fp32",
+    "precision": "na",
+    "direction": "Decryption",
+    "protected": false,
+    "baseline": "refpy-neuralaesbase",
+    "batch_size": 4096,
+    "correctness": {
+      "kat_passed": true,
+      "equiv_passed": null,
+      "vectors": "FIPS-197+AESAVS; original-refpy KAT checks=6",
+      "equiv_samples": 0
+    },
+    "network": {
+      "params": null,
+      "depth_relu": null,
+      "macs_dense": null,
+      "macs_nonzero": null,
+      "corners": null
+    },
+    "throughput": {
+      "mean_time_ms": 762.559404,
+      "blocks_per_sec": 5371.385,
+      "mbps": 0.688,
+      "mbps_std": 0.141
+    },
+    "measurement": {
+      "repetitions": 100,
+      "warmup": 50,
+      "transfer_included": false,
+      "threads": 4
+    },
+    "key_setup_ms": 3.124521,
+    "tooling": {
+      "framework": "torch 2.12.1+cpu; original nn_aes.py; dtype=fp32",
+      "compile": null,
+      "commit": "2918dd2232e8b97be0c09e74b50b8c92c09d5e95"
+    }
+  }
+]

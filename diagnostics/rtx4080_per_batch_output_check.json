@@ -1,0 +1,2833 @@
+{
+  "description": "Per-batch output check of the RTX 4080 main sweep: the compiled, timed model of every fp16 configuration compared block by block with the NumPy oracle at every batch size of the recorded sweep. No timing.",
+  "procedure": {
+    "full_batches_per_size": "max(2, ceil(10000 / batch))",
+    "inputs": "uniformly random blocks, numpy default_rng",
+    "seed": 20261203,
+    "oracle": "neural_ciphers.golden (NumPy)",
+    "model": "runner.py construction: implementation class from the recorded compile label, torch.compile(mode, fullgraph=True, dynamic=False)",
+    "note": "The check ran in a new session after the timed sweep. With max-autotune the kernel configurations chosen by the autotuner can differ between sessions, so the compiled graphs are those of this run, built from the same code, compile settings, GPU and software."
+  },
+  "environment": {
+    "device": "NVIDIA GeForce RTX 4080",
+    "driver": "535.309.01",
+    "framework": "torch 2.12.1+cu126",
+    "commit": "f5fa1a7",
+    "started_utc": "2026-12-03T04:43:57+00:00",
+    "finished_utc": "2026-12-03T05:43:24+00:00"
+  },
+  "configurations": [
+    {
+      "file": "AES-128_Natural_Decryption_fp16_plain.json",
+      "cipher": "AES-128",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralAES",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 19.3
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.3
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.9
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.6
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.2
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.0
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.1
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.2
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.5
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.5
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 15.8
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 15.5
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "AES-128_Natural_Decryption_fp16_protected.json",
+      "cipher": "AES-128",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralAES",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 17.0
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 7.9
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 7.2
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.2
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.1
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.6
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 8.6
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.0
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.6
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.5
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.8
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "AES-128_Natural_Encryption_fp16_plain.json",
+      "cipher": "AES-128",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralAES",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 15.3
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.4
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.2
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.8
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.0
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.0
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.5
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.4
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.7
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.7
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.0
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.8
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "AES-128_Natural_Encryption_fp16_protected.json",
+      "cipher": "AES-128",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralAES",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.1
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.3
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 8.3
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.9
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 8.5
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.0
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 8.9
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.4
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.2
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.2
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.2
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.8
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "AES-128_TTables_Decryption_fp16_plain.json",
+      "cipher": "AES-128",
+      "implementation": "TTables",
+      "direction": "Decryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedTTablesNeuralAES",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 5.0
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.3
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.7
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "AES-128_TTables_Decryption_fp16_protected.json",
+      "cipher": "AES-128",
+      "implementation": "TTables",
+      "direction": "Decryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedTTablesNeuralAES",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 5.5
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.5
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.7
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "AES-128_TTables_Encryption_fp16_plain.json",
+      "cipher": "AES-128",
+      "implementation": "TTables",
+      "direction": "Encryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedTTablesNeuralAES",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.5
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 7.0
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 8.8
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 6.7
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 7.3
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 7.3
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 7.1
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 6.2
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 6.5
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.1
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 7.7
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "AES-128_TTables_Encryption_fp16_protected.json",
+      "cipher": "AES-128",
+      "implementation": "TTables",
+      "direction": "Encryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedTTablesNeuralAES",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.4
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 5.6
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 5.5
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 5.8
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 5.5
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 4.9
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 6.9
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 5.8
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 5.2
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 8.3
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 6.3
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "ARIA-128_Natural_Decryption_fp16_plain.json",
+      "cipher": "ARIA-128",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralARIA",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 27.0
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.7
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 8.2
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.0
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 8.6
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.7
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.8
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 16.4
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 16.3
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 20.5
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.3
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "ARIA-128_Natural_Decryption_fp16_protected.json",
+      "cipher": "ARIA-128",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralARIA",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 28.5
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 9.9
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.8
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 10.3
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 11.1
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.2
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.1
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 15.2
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 15.3
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 16.7
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.3
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.8
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "ARIA-128_Natural_Encryption_fp16_plain.json",
+      "cipher": "ARIA-128",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralARIA",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.9
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.6
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.5
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.5
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.5
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.3
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.5
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.8
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "ARIA-128_Natural_Encryption_fp16_protected.json",
+      "cipher": "ARIA-128",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralARIA",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.5
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.7
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.5
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.5
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.6
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.6
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.4
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.6
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.6
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.7
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.0
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "Camellia-128_Natural_Decryption_fp16_plain.json",
+      "cipher": "Camellia-128",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralCamellia",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 35.6
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 22.1
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 19.3
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 23.8
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 24.8
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 24.4
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 23.8
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 28.4
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 34.7
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 37.4
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 31.0
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 36.3
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "Camellia-128_Natural_Decryption_fp16_protected.json",
+      "cipher": "Camellia-128",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralCamellia",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 29.2
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 20.3
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 19.5
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 20.2
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 23.5
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 25.6
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 28.3
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 26.0
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 29.5
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 43.0
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 35.8
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 40.3
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "Camellia-128_Natural_Encryption_fp16_plain.json",
+      "cipher": "Camellia-128",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralCamellia",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.3
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.9
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.8
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.8
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.8
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.8
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.8
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.8
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 2.3
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.8
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.1
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "Camellia-128_Natural_Encryption_fp16_protected.json",
+      "cipher": "Camellia-128",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralCamellia",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.8
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.2
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.9
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.9
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.0
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.9
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.9
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.8
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.9
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.9
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 2.3
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 1.4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "ChaCha20_Natural_Decryption_fp16_plain.json",
+      "cipher": "ChaCha20",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": false,
+      "compile": "torch.compile:reduce-overhead",
+      "model_class": "NeuralChaCha20",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 145.5
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 16.2
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 15.4
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.8
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.7
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.7
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.2
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "ChaCha20_Natural_Encryption_fp16_plain.json",
+      "cipher": "ChaCha20",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": false,
+      "compile": "torch.compile:reduce-overhead",
+      "model_class": "NeuralChaCha20",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 147.7
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 15.7
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.6
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.2
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 12.0
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 14.0
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 13.4
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "SM4_Natural_Decryption_fp16_plain.json",
+      "cipher": "SM4",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralSM4",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 38.2
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 24.6
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 27.9
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 23.9
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 25.5
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 29.6
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 25.1
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 27.9
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 27.8
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 31.2
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 25.9
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 37.9
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "SM4_Natural_Decryption_fp16_protected.json",
+      "cipher": "SM4",
+      "implementation": "Natural",
+      "direction": "Decryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralSM4",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 32.1
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 23.7
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 21.8
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 24.0
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 30.2
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 28.3
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 27.2
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 29.2
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 27.6
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 34.8
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 30.2
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 35.9
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "SM4_Natural_Encryption_fp16_plain.json",
+      "cipher": "SM4",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": false,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralSM4",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 15.3
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 17.9
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 21.2
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 17.7
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 0.9
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 23.8
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 23.0
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 31.7
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 28.2
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 27.1
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 3.1
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 31.7
+        }
+      ],
+      "passed": true
+    },
+    {
+      "file": "SM4_Natural_Encryption_fp16_protected.json",
+      "cipher": "SM4",
+      "implementation": "Natural",
+      "direction": "Encryption",
+      "protected": true,
+      "compile": "torch.compile:max-autotune+vfused-kernel",
+      "model_class": "VFusedNeuralSM4",
+      "batches": [
+        {
+          "batch_size": 1,
+          "full_batches": 10000,
+          "blocks_checked": 10000,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 30.5
+        },
+        {
+          "batch_size": 64,
+          "full_batches": 157,
+          "blocks_checked": 10048,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 21.0
+        },
+        {
+          "batch_size": 128,
+          "full_batches": 79,
+          "blocks_checked": 10112,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 18.0
+        },
+        {
+          "batch_size": 512,
+          "full_batches": 20,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 21.1
+        },
+        {
+          "batch_size": 1024,
+          "full_batches": 10,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 21.8
+        },
+        {
+          "batch_size": 2048,
+          "full_batches": 5,
+          "blocks_checked": 10240,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 26.3
+        },
+        {
+          "batch_size": 4096,
+          "full_batches": 3,
+          "blocks_checked": 12288,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 25.2
+        },
+        {
+          "batch_size": 8192,
+          "full_batches": 2,
+          "blocks_checked": 16384,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 24.8
+        },
+        {
+          "batch_size": 16384,
+          "full_batches": 2,
+          "blocks_checked": 32768,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 25.8
+        },
+        {
+          "batch_size": 32768,
+          "full_batches": 2,
+          "blocks_checked": 65536,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 32.1
+        },
+        {
+          "batch_size": 65536,
+          "full_batches": 2,
+          "blocks_checked": 131072,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 29.4
+        },
+        {
+          "batch_size": 131072,
+          "full_batches": 2,
+          "blocks_checked": 262144,
+          "wrong_blocks": 0,
+          "nonbinary_output_values": 0,
+          "wrong_rows": [],
+          "passed": true,
+          "seconds": 34.9
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "summary": {
+    "configurations": 22,
+    "batch_sizes_checked": 254,
+    "blocks_checked": 11767776,
+    "wrong_blocks": 0,
+    "failed_batch_sizes": 0,
+    "complete": true
+  }
+}

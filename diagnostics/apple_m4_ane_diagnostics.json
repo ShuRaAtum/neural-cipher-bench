@@ -1,0 +1,828 @@
+{
+  "macos": "26.6.2",
+  "build": "25G83",
+  "coremltools": "9.0",
+  "N": 10000,
+  "cases": [
+    {
+      "impl": "Natural",
+      "batch": 1024,
+      "mode": "keyinput",
+      "export_s": 8.43,
+      "units": {
+        "CPU_ONLY": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_GPU": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_NE": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 80,
+              "rate_pct": 0.8,
+              "wrong_bits_total": 5137,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "num_unique_in_batch_positions": 8,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031,
+                2048,
+                2049,
+                2050,
+                2051
+              ],
+              "sample_xor_hex": [
+                "b2e0bec33d5cfd9548e12c99a00f9b55",
+                "e720abe44686f1d14a0444fc0c710754",
+                "99137374cb644c694e953d3a3aa3f472",
+                "e3d8dfc07a68689da99538fb7ff03ffb",
+                "ea7219b517d27c83f32bb0ce45f8bcea"
+              ]
+            },
+            {
+              "run": 1,
+              "non_binary": false,
+              "wrong_blocks": 80,
+              "rate_pct": 0.8,
+              "wrong_bits_total": 5127,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "num_unique_in_batch_positions": 8,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031,
+                2048,
+                2049,
+                2050,
+                2051
+              ],
+              "sample_xor_hex": [
+                "ebe4f9c093f902797087f2861bf4360b",
+                "e720abe44686f1d14a0444fc0c710754",
+                "99137374cb644c694e953d3a3aa3f472",
+                "e3d8dfc07a68689da99538fb7ff03ffb",
+                "ea7219b517d27c83f32bb0ce45f8bcea"
+              ]
+            }
+          ],
+          "same_idx_across_runs": true,
+          "same_bits_across_runs": false
+        }
+      }
+    },
+    {
+      "impl": "TTables",
+      "batch": 1024,
+      "mode": "keyinput",
+      "export_s": 2.45,
+      "units": {
+        "CPU_ONLY": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_GPU": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_NE": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            },
+            {
+              "run": 1,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ],
+          "same_idx_across_runs": true,
+          "same_bits_across_runs": true
+        }
+      }
+    },
+    {
+      "impl": "TTables",
+      "batch": 2048,
+      "mode": "keyinput",
+      "export_s": 2.88,
+      "units": {
+        "CPU_ONLY": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_GPU": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_NE": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 80,
+              "rate_pct": 0.8,
+              "wrong_bits_total": 5131,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031
+              ],
+              "num_unique_in_batch_positions": 16,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031,
+                2048,
+                2049,
+                2050,
+                2051
+              ],
+              "sample_xor_hex": [
+                "faa68ff1c6d81b36e4bacbcf39977bb4",
+                "393eafed5b4cc22f2a9355905a8252b5",
+                "18fc3c0e0b33d289f6594e017d41ff26",
+                "83d8e9c5c84c10301f5c16198bdf4c54",
+                "19611e7758857f7c6ea6a9577fa2fd6b"
+              ]
+            },
+            {
+              "run": 1,
+              "non_binary": false,
+              "wrong_blocks": 80,
+              "rate_pct": 0.8,
+              "wrong_bits_total": 5131,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031
+              ],
+              "num_unique_in_batch_positions": 16,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031,
+                2048,
+                2049,
+                2050,
+                2051
+              ],
+              "sample_xor_hex": [
+                "faa68ff1c6d81b36e4bacbcf39977bb4",
+                "393eafed5b4cc22f2a9355905a8252b5",
+                "18fc3c0e0b33d289f6594e017d41ff26",
+                "83d8e9c5c84c10301f5c16198bdf4c54",
+                "19611e7758857f7c6ea6a9577fa2fd6b"
+              ]
+            }
+          ],
+          "same_idx_across_runs": true,
+          "same_bits_across_runs": true
+        }
+      }
+    },
+    {
+      "impl": "TTables",
+      "batch": 4096,
+      "mode": "keyinput",
+      "export_s": 3.28,
+      "units": {
+        "CPU_ONLY": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_GPU": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_NE": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 64,
+              "rate_pct": 0.64,
+              "wrong_bits_total": 4135,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1366,
+                1367,
+                1368,
+                1369,
+                1370,
+                1371,
+                1372,
+                1373,
+                2731,
+                2732,
+                2733,
+                2734,
+                2735,
+                2736,
+                2737,
+                2738
+              ],
+              "num_unique_in_batch_positions": 24,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1366,
+                1367,
+                1368,
+                1369,
+                1370,
+                1371,
+                1372,
+                1373,
+                2731,
+                2732,
+                2733,
+                2734
+              ],
+              "sample_xor_hex": [
+                "9da241ad0d9c8b02927ba040c5174a16",
+                "95464b37d0c6e025135effa749936d12",
+                "8fefdd5327599aa8ace6a928a02afce3",
+                "b7aaf215ecaa38ff5912caf8052da6e0",
+                "329c627649b6dc00712cfc821f77a046"
+              ]
+            },
+            {
+              "run": 1,
+              "non_binary": false,
+              "wrong_blocks": 64,
+              "rate_pct": 0.64,
+              "wrong_bits_total": 4120,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1366,
+                1367,
+                1368,
+                1369,
+                1370,
+                1371,
+                1372,
+                1373,
+                2731,
+                2732,
+                2733,
+                2734,
+                2735,
+                2736,
+                2737,
+                2738
+              ],
+              "num_unique_in_batch_positions": 24,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1366,
+                1367,
+                1368,
+                1369,
+                1370,
+                1371,
+                1372,
+                1373,
+                2731,
+                2732,
+                2733,
+                2734
+              ],
+              "sample_xor_hex": [
+                "1ffd28a65745179e4c39607fb7445792",
+                "ada8918a2f168caeec31ce6b0b408b7d",
+                "8fefdd5327599aa8ace6a928a02afce3",
+                "b7aaf215ecaa38ff5912caf8052da6e0",
+                "329c627649b6dc00712cfc821f77a046"
+              ]
+            }
+          ],
+          "same_idx_across_runs": true,
+          "same_bits_across_runs": false
+        }
+      }
+    },
+    {
+      "impl": "Natural",
+      "batch": 1024,
+      "mode": "baked",
+      "export_s": 2.54,
+      "units": {
+        "CPU_ONLY": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_GPU": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_NE": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 80,
+              "rate_pct": 0.8,
+              "wrong_bits_total": 5128,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "num_unique_in_batch_positions": 8,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031,
+                2048,
+                2049,
+                2050,
+                2051
+              ],
+              "sample_xor_hex": [
+                "ebe4f9c093f902797087f2861bf4360b",
+                "e720abe44686f1d14a0444fc0c710754",
+                "99137374cb644c694e953d3a3aa3f472",
+                "e3d8dfc07a68689da99538fb7ff03ffb",
+                "ea7219b517d27c83f32bb0ce45f8bcea"
+              ]
+            },
+            {
+              "run": 1,
+              "non_binary": false,
+              "wrong_blocks": 80,
+              "rate_pct": 0.8,
+              "wrong_bits_total": 5137,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "num_unique_in_batch_positions": 8,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031,
+                2048,
+                2049,
+                2050,
+                2051
+              ],
+              "sample_xor_hex": [
+                "ebe4f9c093f902797087f2861bf4360b",
+                "e720abe44686f1d14a0444fc0c710754",
+                "99137374cb644c694e953d3a3aa3f472",
+                "e3d8dfc07a68689da99538fb7ff03ffb",
+                "ea7219b517d27c83f32bb0ce45f8bcea"
+              ]
+            }
+          ],
+          "same_idx_across_runs": true,
+          "same_bits_across_runs": true
+        }
+      }
+    },
+    {
+      "impl": "TTables",
+      "batch": 2048,
+      "mode": "baked",
+      "export_s": 2.66,
+      "units": {
+        "CPU_ONLY": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_GPU": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 0,
+              "rate_pct": 0.0,
+              "wrong_bits_total": 0,
+              "unique_in_batch_positions": [],
+              "num_unique_in_batch_positions": 0,
+              "sample_global_idx": [],
+              "sample_xor_hex": []
+            }
+          ]
+        },
+        "CPU_AND_NE": {
+          "runs": [
+            {
+              "run": 0,
+              "non_binary": false,
+              "wrong_blocks": 80,
+              "rate_pct": 0.8,
+              "wrong_bits_total": 5131,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031
+              ],
+              "num_unique_in_batch_positions": 16,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031,
+                2048,
+                2049,
+                2050,
+                2051
+              ],
+              "sample_xor_hex": [
+                "faa68ff1c6d81b36e4bacbcf39977bb4",
+                "393eafed5b4cc22f2a9355905a8252b5",
+                "18fc3c0e0b33d289f6594e017d41ff26",
+                "83d8e9c5c84c10301f5c16198bdf4c54",
+                "19611e7758857f7c6ea6a9577fa2fd6b"
+              ]
+            },
+            {
+              "run": 1,
+              "non_binary": false,
+              "wrong_blocks": 80,
+              "rate_pct": 0.8,
+              "wrong_bits_total": 5131,
+              "unique_in_batch_positions": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031
+              ],
+              "num_unique_in_batch_positions": 16,
+              "sample_global_idx": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                1024,
+                1025,
+                1026,
+                1027,
+                1028,
+                1029,
+                1030,
+                1031,
+                2048,
+                2049,
+                2050,
+                2051
+              ],
+              "sample_xor_hex": [
+                "faa68ff1c6d81b36e4bacbcf39977bb4",
+                "393eafed5b4cc22f2a9355905a8252b5",
+                "18fc3c0e0b33d289f6594e017d41ff26",
+                "83d8e9c5c84c10301f5c16198bdf4c54",
+                "19611e7758857f7c6ea6a9577fa2fd6b"
+              ]
+            }
+          ],
+          "same_idx_across_runs": true,
+          "same_bits_across_runs": true
+        }
+      }
+    }
+  ]
+}
